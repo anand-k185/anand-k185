@@ -5,7 +5,6 @@
 <b>Controls · Perception · Embedded Software · Hardware Integration</b><br>
 EE @ Purdue
 </p>
-<p align="center"><i>Open to Summer 2027 internships in robotics, and embedded systems.</i></p>
  
 ## 🚀 Core Projects
 
